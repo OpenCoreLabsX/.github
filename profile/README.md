@@ -8,6 +8,13 @@
 
 # OpenCoreLabsX
 
+<p>
+  <img src="https://img.shields.io/badge/IP_Cores-4_Active-blue?style=flat&logo=github" alt="IP Cores">
+  <img src="https://img.shields.io/badge/Language-SystemVerilog-brightgreen?style=flat" alt="Language">
+  <img src="https://img.shields.io/badge/Verification-UVM_Ready-success?style=flat" alt="Verification">
+  <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat" alt="License">
+</p>
+
 Open-source Digital IC Design, Verification, and Hardware Innovation Lab.
 
 **RTL Design • IP Integration • Verification • Embedded Systems**
