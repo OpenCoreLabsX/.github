@@ -10,3 +10,4 @@
 🍿 Fun facts - what does your team eat for breakfast?
 🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 -->
+<img width="2172" height="724" alt="ChatGPT Image Jul 1, 2026, 10_25_03 PM" src="https://github.com/user-attachments/assets/405bf82a-d351-42bb-b5c3-71faf51d77c2" />
