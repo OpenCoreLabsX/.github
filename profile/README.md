@@ -23,6 +23,5 @@ Open-source Digital IC Design, Verification, and Hardware Innovation Lab.
 
 ## Contributing
 
-Bug fixes, RTL improvements, testbenches, examples, and documentation are welcome.
-
+> **Open cores, open collabs — that’s OpenCoreLabsX.**
 </div>
