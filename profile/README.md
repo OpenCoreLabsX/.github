@@ -21,39 +21,34 @@ RTL Design · IP Integration · Verification · Embedded Systems
 
 <br/>
 
-## 🧩 IP Cores
+## Highlights
 
 <table>
 <tr>
 <th>Core</th>
 <th>Description</th>
-<th>Stack</th>
 </tr>
 <tr>
 <td><a href="https://github.com/OpenCoreLabsX/axi-qspi-controller"><b>axi-qspi-controller</b></a></td>
 <td>AXI-based Quad SPI flash controller</td>
-<td>SystemVerilog · AXI</td>
 </tr>
 <tr>
 <td><a href="https://github.com/OpenCoreLabsX/apb-timer-core"><b>apb-timer-core</b></a></td>
 <td>APB TIMER core with PWM mode</td>
-<td>SystemVerilog · APB</td>
 </tr>
 <tr>
 <td><a href="https://github.com/OpenCoreLabsX/apb-i2c-core"><b>apb-i2c-core</b></a></td>
 <td>APB-based I2C controller</td>
-<td>SystemVerilog · APB</td>
 </tr>
 <tr>
 <td><a href="https://github.com/OpenCoreLabsX/apb-usart-core"><b>apb-usart-core</b></a></td>
 <td>APB-based USART controller</td>
-<td>SystemVerilog · APB</td>
 </tr>
 </table>
 
 <br/>
 
-## ⚙️ Focus Areas
+## Focus Areas
 
 **Bus Protocols**
 
@@ -71,25 +66,28 @@ RTL Design · IP Integration · Verification · Embedded Systems
 <p>
   <img src="https://img.shields.io/badge/-RTL_Design-0e9ddf?style=flat-square" alt="RTL Design">
   <img src="https://img.shields.io/badge/-ASIC%2FFPGA-0e9ddf?style=flat-square" alt="ASIC/FPGA">
-  <img src="https://img.shields.io/badge/-UVM-2ea44f?style=flat-square" alt="UVM">
-  <img src="https://img.shields.io/badge/-Formal_Verification-2ea44f?style=flat-square" alt="Formal Verification">
-  <img src="https://img.shields.io/badge/-DFT-2ea44f?style=flat-square" alt="DFT">
+  <img src="https://img.shields.io/badge/-UVM-0e9ddf?style=flat-square" alt="UVM">
+  <img src="https://img.shields.io/badge/-Formal_Verification-0e9ddf?style=flat-square" alt="Formal Verification">
+  <img src="https://img.shields.io/badge/-DFT-0e9ddf?style=flat-square" alt="DFT">
 </p>
 
 **Integration**
 
 <p>
-  <img src="https://img.shields.io/badge/-SoC_Integration-8a2be2?style=flat-square" alt="SoC Integration">
-  <img src="https://img.shields.io/badge/-Embedded_Systems-orange?style=flat-square" alt="Embedded Systems">
+  <img src="https://img.shields.io/badge/-SoC_Integration-2a2a2a?style=flat-square" alt="SoC Integration">
+  <img src="https://img.shields.io/badge/-Embedded_Systems-2a2a2a?style=flat-square" alt="Embedded Systems">
 </p>
 
 <br/>
 
-## 🤝 Contributing
+## Contributing
 
 **Open cores, open collabs — that's OpenCoreLabsX.**
 
 Issues, pull requests, and RTL reviews are welcome on any core above.
+
+Read the [contribution guidelines](https://github.com/OpenCoreLabsX/.github/blob/main/CONTRIBUTING.md)
+before starting a change.
 
 <br/>
 
