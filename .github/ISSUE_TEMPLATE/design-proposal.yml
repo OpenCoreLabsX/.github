@@ -1,0 +1,57 @@
+name: Design proposal
+description: Propose a feature or a change to architecture, interfaces, or behavior
+title: "[proposal/block] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and motivation
+      description: What problem should be solved, and why is it worth solving?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed design
+      description: Describe behavior, interfaces, registers, states, and data flow.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Compare reasonable alternatives and explain the trade-offs.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Compatibility and implementation impact
+      description: Cover ports, registers, reset, CDC, timing, area, and dependencies.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification plan
+      description: List tests, assertions, coverage, error cases, and acceptance criteria.
+    validations:
+      required: true
+  - type: textarea
+    id: rollout
+    attributes:
+      label: Delivery plan
+      description: Explain how the work can be split into small reviewable pull requests.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I searched for related issues and pull requests.
+          required: true
+        - label: I will wait for design agreement before implementation.
+          required: true
