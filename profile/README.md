@@ -86,6 +86,8 @@ RTL Design · IP Integration · Verification · Embedded Systems
 
 Issues, pull requests, and RTL reviews are welcome on any core above.
 
+➡️ **[Choose an open RTL or verification task](https://github.com/OpenCoreLabsX/.github/issues/2)**
+
 Read the [contribution guidelines](https://github.com/OpenCoreLabsX/.github/blob/main/CONTRIBUTING.md)
 before starting a change.
 
