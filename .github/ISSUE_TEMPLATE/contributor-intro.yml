@@ -1,0 +1,60 @@
+name: "🚀 Claim a Task / Contributor Intro"
+description: Pick a task from our contributor board and introduce yourself.
+title: "[Task Claim]: "
+labels: ["help wanted"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Welcome to OpenCoreLabsX! 👋 
+        Use this form to claim an open task from our [Contributor Task Board](https://github.com/OpenCoreLabsX/.github/issues/2).
+
+  - type: input
+    id: reddit_discord_username
+    attributes:
+      label: Reddit / Discord Username
+      description: Where did you find us? Let us know your username there so we can say hi!
+      placeholder: e.g. u/Friendly_Gold_9572 or discord_user#1234
+    validations:
+      required: false
+
+  - type: dropdown
+    id: target_area
+    attributes:
+      label: Which area do you want to contribute to?
+      description: Select the IP core or area you are interested in.
+      options:
+        - APB Timer/PWM (RTL/DV)
+        - APB I2C (RTL/DV)
+        - APB USART (RTL/DV)
+        - AXI QSPI (RTL/DV)
+        - APB GPIO (New IP)
+        - Documentation / Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: experience
+    attributes:
+      label: Your Background & Experience
+      description: Tell us a bit about your experience with SystemVerilog, UVM, or digital design in general. (Beginners are absolutely welcome!)
+      placeholder: I am a student / I have worked with Verilog before / I want to learn UVM...
+    validations:
+      required: true
+
+  - type: textarea
+    id: specific_task
+    attributes:
+      label: Specific Task or Idea
+      description: If you know exactly what you want to do (e.g., "I want to write assertions for the Timer"), describe it here.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: agreements
+    attributes:
+      label: Acknowledgements
+      options:
+        - label: I have read the [Contributing Guidelines](https://github.com/OpenCoreLabsX/.github/blob/main/CONTRIBUTING.md).
+          required: true
